@@ -1,0 +1,1 @@
+This project is a backend service of the Festival planner repo. To find the full documentation go to [Festival Planner](https://github.com/RenoMuijsenberg/S3-Festival-Planner-Angular/wiki).
